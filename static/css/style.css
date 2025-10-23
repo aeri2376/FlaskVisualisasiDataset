@@ -1,0 +1,40 @@
+body {
+    background: #f9fbff;
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+  }
+  
+  .hero {
+    background: linear-gradient(90deg, #00b4d8, #0077b6);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  .chart-img {
+    width: 100%;
+    height: auto;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+  
+  .chart-img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 25px rgba(0, 123, 255, 0.3);
+  }
+  
+  .card {
+    background-color: #ffffff;
+    border-radius: 15px;
+  }
+  
+  .card-body {
+    background-color: #f8faff;
+    border-top: 1px solid #e3e6f0;
+  }
+  
+  .footer {
+    background-color: #0077b6;
+  }
+  
+  .text-primary {
+    color: #0077b6 !important;
+  }
+  
